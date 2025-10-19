@@ -1,0 +1,9 @@
+input.invalid {
+  border: 1.5px solid #e74c3c !important;
+  box-shadow: 0 0 0 3px rgba(231,76,60,0.08)!important;
+}
+
+input::placeholder {
+  color: rgb(173, 172, 172)!important;
+  
+}
